@@ -6,5 +6,7 @@ WhereTheyPlay is an android application created as semestral project for CTU cou
 ## Progress
 
 ### Week 1
-* test
-* list
+* prepared concept of the application
+* created project repository
+* created wiki page
+* started choosing APIs to be used
