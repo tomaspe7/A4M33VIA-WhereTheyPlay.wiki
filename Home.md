@@ -1,1 +1,3 @@
-Welcome to the A4M33VIA-WhereTheyPlay wiki!
+Welcome to the WhereTheyPlay wiki!
+
+## Week 1
