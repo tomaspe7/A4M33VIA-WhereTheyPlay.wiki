@@ -15,7 +15,7 @@ WhereTheyPlay is an android application created as semestral project for CTU cou
 * APIs selection process continues
 
 ### Week 3
-* finish APIs selection process
+* finish APIs selection process:
      * football resutls API: http://api.football-data.org
      * GoogleMaps API
      * own API providing stadium name for given team
@@ -24,5 +24,5 @@ WhereTheyPlay is an android application created as semestral project for CTU cou
 * testing football results API
 
 ### Week 5
-* started Android app project
+* started Android app project:
      * implemented football results API and GoogleMaps API
